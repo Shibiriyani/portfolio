@@ -483,6 +483,6 @@ textarea{min-height:120px;resize:vertical}
 
 /* ALTI robot mark beside the eyebrow */
 .alti-eyebrow{display:flex;align-items:center;gap:12px}
-.alti-bot{flex:none;width:32px;aspect-ratio:96/117;background:var(--gold);-webkit-mask:url(logos/alti-robot.png) center/contain no-repeat;mask:url(logos/alti-robot.png) center/contain no-repeat;animation:botbob 3.2s ease-in-out infinite}
+.alti-bot{flex:none;width:32px;aspect-ratio:96/117;background:var(--gold);-webkit-mask:url(alti-robot.png) center/contain no-repeat;mask:url(alti-robot.png) center/contain no-repeat;animation:botbob 3.2s ease-in-out infinite}
 @keyframes botbob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(-4deg)}}
 @media (prefers-reduced-motion:reduce){.alti-bot{animation:none}}
