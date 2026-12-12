@@ -24,7 +24,7 @@
   $$('.links a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
 
   // active section highlight
-  var navLinks=$$('.links a'), secs=['about','alti','experience','recognition','dance','contact'].map(function(id){return document.getElementById(id)});
+  var navLinks=$$('.links a'), secs=['about','alti','aigraveyard','experience','recognition','dance','contact'].map(function(id){return document.getElementById(id)});
   if('IntersectionObserver' in window){
     var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id&&!a.classList.contains('cta'))})}})},{rootMargin:'-45% 0px -50% 0px'});
     secs.forEach(function(s){so.observe(s)});
